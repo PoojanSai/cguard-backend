@@ -12,6 +12,7 @@ import logging
 from app.database import Base, engine
 from app.routes import auth_routes, spam_routes, history_routes
 from app.core.limiter import limiter
+from app import models
 
 
 # ─── Logging ──────────────────────────────────────────────────────────────────
